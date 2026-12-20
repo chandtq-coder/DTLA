@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Nhà máy phân bón">
+  <rect width="512" height="512" rx="104" fill="#2f6b34"/>
+  <path d="M96 400V250l80 46v-46l80 46v-46l80 46V140h48v260z" fill="#f4f6f1"/>
+  <rect x="352" y="104" width="48" height="24" rx="6" fill="#f4f6f1"/>
+  <path d="M256 330c40-60 96-72 136-70-4 48-34 106-112 110-10 0-18-2-24-4z" fill="#8fd18a"/>
+  <path d="M244 386c20-44 52-80 110-108" stroke="#2f6b34" stroke-width="10" fill="none" stroke-linecap="round"/>
+</svg>
