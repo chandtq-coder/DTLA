@@ -1,8 +1,8 @@
 // Service worker: lưu sẵn toàn bộ ứng dụng để chạy ngoại tuyến. Đổi VERSION khi phát hành bản mới.
-const VERSION = "dtla-v1";
+const VERSION = "dtla-v2";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./manifest.webmanifest",
-  "./js/app.js", "./js/data.js", "./js/due.js",
+  "./admin.html", "./js/app.js", "./js/admin.js", "./js/api.js", "./js/config.js", "./js/content.js", "./js/util.js", "./js/data.js", "./js/due.js", "./js/vendor/supabase.js",
   "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png",
 ];
 
